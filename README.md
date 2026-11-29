@@ -23,7 +23,7 @@ More projects coming soon!
 
 ### 📫 Connect with Me
 
-- LinkedIn: [My LinkedIn Profile](linkedin.com/in/pasindu-karunathilaka-b1b710351)
+- LinkedIn: linkedin.com/in/pasindu-karunathilaka
 
 ---
 
